@@ -1,0 +1,137 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+body{
+background:#111;
+color:white;
+min-height:200vh;
+}
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#eba31d;
+padding:20px;
+}
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+nav a{
+text-decoration:none;
+color:black;
+transition:0.3s;
+}
+nav a:hover{
+transform:scale(1.15);
+color: white;
+transition: 0.5s;
+}
+.centro{
+text-align:center;
+padding:13%;
+background-color:black;
+color: white;
+}
+.centro h1{
+font-size:45px;
+margin-bottom:20px;
+text-decoration: underline;
+}
+.centro p{
+font-size:18px;
+}
+.contenedor{
+position:relative;
+width:90%;
+margin:auto;
+padding:60px 20px;
+display:flex;
+justify-content:center;
+gap:30px;
+}
+.carta{
+position:relative;
+width:320px;
+background:#2b2a2a;
+border-radius:20px;
+transition:0.4s ease;
+overflow:hidden;
+}
+.carta:hover{
+transform:translateY(-10px) scale(1.03);
+}
+.carta img{
+width:100%;
+aspect-ratio:20px;
+object-fit:cover;
+filter:brightness(40%) grayscale(100%);
+transition:0.4s ease;
+
+}
+.carta:hover img{
+filter:brightness(130%) grayscale(0%);
+transform:scale(1.05);
+}
+.anakin:hover{
+box-shadow:0 0 18px #00bfff;
+transition:0.5s ease;
+}
+.vader:hover{
+box-shadow: 0 0 18px #ff0000;
+transition:0.5s ease;
+}
+.contenido{
+padding:20px;
+}
+.contenido h2{
+margin-bottom:10px;
+}
+.contenido p{
+color:#cfcfcf;
+}
+.etiqueta{
+position:absolute;
+top:15px;
+right:15px;
+padding:8px 14px;
+border-radius:5px;
+font-size:12px;
+font-weight:bold;
+color:white;
+z-index:10;
+}
+.jedi{
+background:#00bfffe5;
+}
+.sith{
+background:#ff0000;
+}
+.boton{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background-color:rgb(245, 182, 66);
+color:black;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+font-weight:bold;
+border-radius:50%;
+text-decoration:none;
+z-index:9999;
+margin:0;
+padding:0;
+line-height:0;
+transition:0.3s ease;
+}
+.boton:hover{
+transform:scale(1.1);
+}
